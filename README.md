@@ -2,7 +2,7 @@
 
 Alessio Bolla · Advanced Data Analytics, HEC Lausanne, autumn 2026
 
-**Paper:** [`paper.pdf`](paper.pdf) · **Recorded talk (about 15 minutes):** _link to be added_
+**Paper:** [`paper.pdf`](paper.pdf) · **Recorded talk (about 15 minutes):** [watch the video](https://drive.google.com/file/d/1WSrCzNhYKKcgechJYhQ7Jj7DcomhYiNS/view?usp=sharing)
 
 ## The question and the answer in brief
 
