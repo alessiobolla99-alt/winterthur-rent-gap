@@ -1,0 +1,44 @@
+\begin{table}[htbp]
+\centering
+\caption{Accuracy on the test years 2023--2024 (28 rows for rents, 24 for prices and yields), all models fitted on 2016--2022. RMSE in log points $\times 100$ for rents and prices and in percentage points for the yield. Skill: reduction in mean squared error relative to the last-value forecast.}
+\small
+\setlength{\tabcolsep}{4pt}
+\label{tab:accuracy_full}
+\begin{tabular}{lllrrrr}
+\toprule
+ &  &  & RMSE & RMSE 2023 & RMSE 2024 & Skill (\%) \\
+Target & Model & Inputs &  &  &  &  \\
+\midrule
+Asking rent & Last value & -- & 8.50 & 6.45 & 10.14 & 0.00 \\
+ & Ridge & Trend only & 7.79 & 5.90 & 9.31 & 15.94 \\
+ &  & Trend + rates & 7.55 & 5.45 & 9.18 & 21.14 \\
+ &  & Trend + vacancy & 7.11 & 5.54 & 8.40 & 29.90 \\
+ & Random forest & Trend only & 8.59 & 5.95 & 10.59 & -2.12 \\
+ &  & Trend + rates & 9.04 & 6.21 & 11.17 & -13.11 \\
+ &  & Trend + vacancy & 8.49 & 5.85 & 10.48 & 0.22 \\
+ & Boosting & Trend only & 8.08 & 5.72 & 9.89 & 9.57 \\
+ &  & Trend + rates & 8.10 & 5.72 & 9.92 & 9.16 \\
+ &  & Trend + vacancy & 8.22 & 6.05 & 9.92 & 6.45 \\
+Asking price & Last value & -- & 15.27 & 17.10 & 13.54 & 0.00 \\
+ & Ridge & Trend only & 8.24 & 7.77 & 8.62 & 70.88 \\
+ &  & Trend + rates & 8.97 & 9.34 & 8.64 & 65.54 \\
+ &  & Trend + vacancy & 10.05 & 9.38 & 10.58 & 56.72 \\
+ & Random forest & Trend only & 9.92 & 9.26 & 10.45 & 57.81 \\
+ &  & Trend + rates & 10.06 & 9.34 & 10.63 & 56.62 \\
+ &  & Trend + vacancy & 9.81 & 9.19 & 10.30 & 58.78 \\
+ & Boosting & Trend only & 11.12 & 11.31 & 10.96 & 46.97 \\
+ &  & Trend + rates & 10.00 & 9.31 & 10.55 & 57.14 \\
+ &  & Trend + vacancy & 9.97 & 9.34 & 10.47 & 57.40 \\
+Gross yield & Last value & -- & 0.43 & 0.51 & 0.36 & 0.00 \\
+ & Ridge & Trend only & 0.38 & 0.27 & 0.46 & 22.18 \\
+ &  & Trend + rates & 0.38 & 0.29 & 0.44 & 25.36 \\
+ &  & Trend + vacancy & 0.44 & 0.33 & 0.52 & -4.64 \\
+ & Random forest & Trend only & 0.28 & 0.25 & 0.30 & 58.39 \\
+ &  & Trend + rates & 0.27 & 0.21 & 0.32 & 60.42 \\
+ &  & Trend + vacancy & 0.28 & 0.23 & 0.31 & 59.38 \\
+ & Boosting & Trend only & 0.29 & 0.25 & 0.33 & 54.69 \\
+ &  & Trend + rates & 0.29 & 0.24 & 0.32 & 56.01 \\
+ &  & Trend + vacancy & 0.31 & 0.30 & 0.32 & 49.89 \\
+\bottomrule
+\end{tabular}
+\end{table}

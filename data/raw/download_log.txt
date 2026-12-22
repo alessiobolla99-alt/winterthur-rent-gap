@@ -1,0 +1,6 @@
+Downloaded on 2026-10-21
+winterthur_asking_vs_existing_rents.csv: https://daten.statistik.zh.ch/ogd/daten/ressourcen/KTZH_00003156_00006770.csv
+winterthur_listings_rent_price.csv: https://daten.statistik.zh.ch/ogd/daten/ressourcen/KTZH_00003153_00006764.csv
+winterthur_vacancy.csv: https://daten.statistik.zh.ch/ogd/daten/ressourcen/KTZH_00002582_00005283.csv
+snb_zikrepro.csv: https://data.snb.ch/api/cube/zikrepro/data/csv/en
+snb_rendoblim.csv: https://data.snb.ch/api/cube/rendoblim/data/csv/en

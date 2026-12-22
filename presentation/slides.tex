@@ -1,0 +1,210 @@
+% Winterthur rent-gap project: slides for the recorded talk (about 15 minutes).
+% Compile twice, from this folder:  pdflatex slides  (the second run fixes the page count).
+% The figures are the notebooks' output in ../figures; every number is in ../results/numbers.json.
+\documentclass[11pt,aspectratio=169]{beamer}
+\usecolortheme{seagull}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\scriptsize\insertframenumber\,/\,\inserttotalframenumber\hspace{1.2em}\vspace{0.8em}}
+\usepackage{booktabs}
+\graphicspath{{../figures/}}
+
+\title{Market rents, sitting-tenant rents\\and interest rates in Winterthur}
+\subtitle{Evidence from districts and listings, 2016--2024}
+\author{Alessio Bolla}
+\institute{HEC Lausanne --- Advanced Data Analytics}
+\date{Autumn 2026}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% ===== The question (2 min) =====
+
+\begin{frame}{A tightening market, and rates that jumped once}
+  \centering
+  \includegraphics[width=\textwidth]{fig1_market.pdf}
+  \vspace{0.3em}
+  \begin{itemize}
+    \item Asking rents +4\% in 2016--2022, then +10\% in two years; prices +39\% overall
+    \item Gross yield 3.5\% $\to$ 2.8\%; vacancy 0.75\% (2019) $\to$ 0.14\% (2024)
+    \item 5-year mortgage rate flat at about 1.1--1.2\%, then 2.2\% (2022) and 2.8\% (2023)
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{What this project asks}
+  \begin{block}{The question}
+    How large is the gap between \emph{asking rents} and the rents paid by \emph{sitting
+    tenants} in Winterthur?\\[0.3em]
+    Do asking rents, asking prices and the gross yield move with mortgage rates and vacancy,
+    in a way that improves their forecasts \emph{beyond a trend}?
+  \end{block}
+  \vspace{0.5em}
+  \begin{itemize}
+    \item Theory: price = capitalised rent, so lower rates $\to$ higher prices, lower yields
+    \item Less slack (lower vacancy) $\to$ higher asking rents
+    \item Sitting tenants are protected: their rents follow the reference rate and costs
+  \end{itemize}
+\end{frame}
+
+% ===== The data (2 min) =====
+
+\begin{frame}{Data: four public sources}
+  \begin{columns}[T]
+    \begin{column}{0.56\textwidth}
+      \begin{itemize}
+        \item City of Winterthur: asking vs sitting-tenant rents, by district, rooms, owner type;
+          three windows 2017--2023
+        \item City of Winterthur: listings, asking rent and price per m$^2$, 7 districts,
+          older/new flats, 2016--2024
+        \item Vacancy rate of Winterthur since 1984
+        \item SNB: 5-year mortgage rate, 10-year Confederation yield
+      \end{itemize}
+    \end{column}
+    \begin{column}{0.40\textwidth}
+      \begin{itemize}
+        \item Checks: districts add up to the city; older + new = all
+        \item Noise of each median from $n$ and the IQR
+        \item Rent listings fall from 2,521 (2022) to 936 (2023)
+        \item Panel: 7 districts $\times$ 2 ages $\times$ 9 years = 126 rows (96 with prices)
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ===== Part 1: the rent gap =====
+
+\begin{frame}{Asking rents are about a sixth above sitting-tenant rents}
+  \centering
+  \includegraphics[width=\textwidth]{fig2_rent_gap.pdf}
+  \begin{itemize}
+    \item City-wide gap: 17\%, 15\%, 16\% in the three windows; about 30\% for 6+ rooms
+    \item About 40\% against cooperative tenants, 13--14\% against other tenants
+  \end{itemize}
+\end{frame}
+
+% ===== The method (4 min) =====
+
+\begin{frame}{2023 and 2024 lie beyond anything the models saw}
+  \centering
+  \includegraphics[width=\textwidth]{fig3_input_ranges.pdf}
+  \begin{itemize}
+    \item Rates and vacancy are the same for all districts in a year
+    \item So: 7 training years of information about them, 2 test years
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{How the forecasts are made and scored}
+  \small
+  \begin{columns}[T]
+    \begin{column}{0.5\textwidth}
+      \textbf{Targets} (separately)
+      \begin{itemize}
+        \item log asking rent, log asking price, gross yield
+      \end{itemize}
+      \textbf{Inputs}
+      \begin{itemize}
+        \item Trend only: district, flat age, year
+        \item Trend + mortgage rate + bond yield
+        \item Trend + vacancy rate
+      \end{itemize}
+      \textbf{Benchmark}: last value
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \textbf{Models}
+      \begin{itemize}
+        \item Ridge regression: extrapolates slopes in a straight line
+        \item Random forest, boosting: \emph{cannot} extrapolate beyond the training range
+        \item Gaussian process on top of a ridge trend: per-cell noise, predictive uncertainty
+        \item No neural network: 42--98 training rows
+      \end{itemize}
+      \textbf{Split}
+      \begin{itemize}
+        \item Train 2016--2022, test 2023--2024
+        \item Expanding-window CV on 2019--2022
+      \end{itemize}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{The year is the unit of evidence}
+  \begin{itemize}
+    \item 28 test rows for rents are \emph{two years}, each seen through 14 cells
+    \item No p-value from two years
+    \item Instead: six one-year-ahead comparisons (2019--2024), each from earlier years only
+    \item Plus robustness checks, and the GP's own uncertainty
+  \end{itemize}
+\end{frame}
+
+% ===== Results (5 min) =====
+
+\begin{frame}{Extrapolation decides who wins}
+  \centering
+  \includegraphics[width=\textwidth]{fig4_forecasts.pdf}
+  \begin{itemize}
+    \item Prices kept rising: ridge (extends the trend) best, 8.24 vs 15.27 for the last value
+    \item Yield stopped falling: trees (stay at 2022) best, 0.27--0.31 vs 0.38 for ridge
+    \item Rents broke their trend: nobody sees the 2023--24 rise
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Rates do not help in a way that survives the checks}
+  \centering
+  \includegraphics[width=0.74\textwidth]{fig5_gain_by_year.pdf}
+  \begin{itemize}
+    \item Rates lower the error in 13 of 54 model--target--years
+    \item Test-year gains (ridge rents, boosting prices) come with validation-year losses
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Why: everything the models know about rates comes from 2022}
+  \centering
+  \includegraphics[width=\textwidth]{fig6_rate_scenarios.pdf}
+  \begin{itemize}
+    \item Ridge: higher rates raise prices ($+1.6$ log points under 2023 rates): wrong sign
+    \item Trees: any rate above 2021 means ``2022''; the 2023 rate changes nothing
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Vacancy, robustness and the Gaussian process}
+  \begin{itemize}
+    \item Vacancy helps in 32 of 54 model--target--years; for rents in 11 of 15 robustness cases
+    \item But test vacancy (0.14--0.19\%) is below the training range
+    \item Rates help in 27 of 63 robustness cases; the yield is the best case (16 of 21), small gains
+  \end{itemize}
+  \centering
+  \includegraphics[width=0.85\textwidth]{fig7_gp_scenarios.pdf}
+  \begin{itemize}
+    \item GP: best with the trend only for rents (7.20); uses bond yield and vacancy as year labels
+      for prices; uncertainty grows 1.7--2.5 times under unseen inputs
+  \end{itemize}
+\end{frame}
+
+% ===== Next steps (2 min) =====
+
+\begin{frame}{What we learn, and what to do next}
+  \begin{block}{Answer}
+    Asking rents are about 16\% above sitting-tenant rents (40\% for cooperatives), a gap that
+    barely moved in 2017--2023. Mortgage rates do not improve the forecasts of any of the four
+    models; vacancy is a promising input for asking rents, but two test years cannot establish it.
+  \end{block}
+  \vspace{0.3em}
+  \begin{itemize}
+    \item Not ``rates do not matter'': the data contain one rate jump
+  \end{itemize}
+  \textbf{Next steps}
+  \begin{itemize}
+    \item Rent-gap windows after 2023, as the reference rate reaches sitting tenants
+    \item Other Swiss cities: same rates, different vacancy, which separates the channels
+    \item A longer history of listings, if it can be obtained
+  \end{itemize}
+\end{frame}
+
+\begin{frame}
+  \centering
+  \Large Thank you\\[1em]
+  \normalsize Repository: \texttt{github.com/alessiobolla99-alt/winterthur-rent-gap}
+\end{frame}
+
+\end{document}

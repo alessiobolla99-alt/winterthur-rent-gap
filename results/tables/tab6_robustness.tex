@@ -1,0 +1,36 @@
+\begin{table}[htbp]
+\centering
+\caption{Robustness checks: change in test mean squared error (\%) when the interest rates or the vacancy rate are added to the trend-only version of each model. Negative values mean the extra inputs help. Each row changes one thing relative to the main specification.}
+\small
+\setlength{\tabcolsep}{4pt}
+\label{tab:robustness_full}
+\begin{tabular}{llrrrrrr}
+\toprule
+ & target & \multicolumn{2}{c}{Asking rent} & \multicolumn{2}{c}{Asking price} & \multicolumn{2}{c}{Gross yield} \\
+ &  & Rates & Vacancy & Rates & Vacancy & Rates & Vacancy \\
+Model & Check &  &  &  &  &  &  \\
+\midrule
+Ridge & Main specification & -6 & -17 & 18 & 49 & -4 & 34 \\
+ & Re-fitted every year & 9 & -15 & 16 & 25 & -4 & 13 \\
+ & Last year's values & 194 & -30 & 9458 & -7 & 1863 & -24 \\
+ & Mortgage rate only & -7 & -- & 21 & -- & -4 & -- \\
+ & Bond yield only & -3 & -- & 11 & -- & -9 & -- \\
+ & All flats per district & 1 & -17 & 24 & 67 & -7 & 45 \\
+ & Default settings & -12 & -17 & 16 & 51 & 5 & 40 \\
+Random forest & Main specification & 11 & -2 & 3 & -2 & -5 & -2 \\
+ & Re-fitted every year & 14 & -5 & 5 & 0 & -14 & -1 \\
+ & Last year's values & 71 & -2 & 365 & -2 & 54 & -1 \\
+ & Mortgage rate only & 12 & -- & 1 & -- & -5 & -- \\
+ & Bond yield only & 9 & -- & 6 & -- & -2 & -- \\
+ & All flats per district & 9 & -0 & 2 & -8 & -1 & 2 \\
+ & Default settings & -5 & -6 & -9 & -15 & 15 & 5 \\
+Boosting & Main specification & 0 & 3 & -19 & -20 & -3 & 11 \\
+ & Re-fitted every year & 2 & 24 & -23 & -22 & -4 & 18 \\
+ & Last year's values & 4 & 4 & 6 & -24 & -17 & 9 \\
+ & Mortgage rate only & 1 & -- & -23 & -- & -4 & -- \\
+ & Bond yield only & 0 & -- & -19 & -- & -3 & -- \\
+ & All flats per district & 0 & -1 & -2 & -3 & -7 & -0 \\
+ & Default settings & 2 & 1 & 2 & 1 & 7 & -1 \\
+\bottomrule
+\end{tabular}
+\end{table}

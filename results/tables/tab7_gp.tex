@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{The Gaussian process on the test years: RMSE (log points $\times 100$ for rents and prices, pp for the yield), the RMSE of the ridge model with the same inputs, the share of test values inside the 90\% predictive interval, the average predictive SD in 2023, and the fitted length scales (LS, in standard deviations of the input; 1,000 is the upper bound, meaning the input is ignored). Inputs: the trend, and the trend with the rates or the vacancy rate.}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\label{tab:gp}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+ &  & RMSE & Ridge & Cover. & SD 2023 & LS year & LS mortg. & LS bond & LS vac. \\
+Target & Inputs &  &  &  &  &  &  &  &  \\
+\midrule
+Asking rent & Trend & 7.20 & 7.79 & 57 & 1.97 & 0.90 & -- & -- & -- \\
+ & + rates & 7.50 & 7.55 & 54 & 2.86 & -- & 0.50 & 223.39 & -- \\
+ & + vacancy & 7.75 & 7.11 & 61 & 2.79 & -- & -- & -- & 0.62 \\
+Asking price & Trend & 8.24 & 8.24 & 83 & 4.61 & 0.01 & -- & -- & -- \\
+ & + rates & 8.24 & 8.97 & 88 & 4.68 & -- & 1.94 & 0.01 & -- \\
+ & + vacancy & 8.24 & 10.05 & 83 & 4.61 & -- & -- & -- & 0.04 \\
+Gross yield & Trend & 0.38 & 0.38 & 67 & 0.18 & 0.33 & -- & -- & -- \\
+ & + rates & 0.38 & 0.38 & 71 & 0.21 & -- & 0.85 & 1000.00 & -- \\
+ & + vacancy & 0.38 & 0.44 & 75 & 0.20 & -- & -- & -- & 0.83 \\
+\bottomrule
+\end{tabular}
+\end{table}

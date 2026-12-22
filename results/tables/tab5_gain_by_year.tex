@@ -1,0 +1,32 @@
+\begin{table}[htbp]
+\centering
+\caption{Change in mean squared error (\%) when the rates or the vacancy rate are added to the trend-only version of each model, by forecast year. Negative values mean the extra inputs help. 2019--2022 are validation years (each forecast from a model fitted on earlier years only), 2023--2024 the test years. Better: years in which the extra inputs help.}
+\small
+\setlength{\tabcolsep}{4pt}
+\label{tab:gain}
+\begin{tabular}{lllrrrrrrl}
+\toprule
+ &  &  & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & Better \\
+Target & Model & Added &  &  &  &  &  &  &  \\
+\midrule
+Asking rent & Ridge & Rates & 66 & 14 & 9 & 551 & -15 & -3 & 2/6 \\
+ &  & Vacancy & 4 & 5 & -0 & -5 & -12 & -19 & 4/6 \\
+ & Random forest & Rates & 40 & -8 & 0 & 95 & 9 & 11 & 1/6 \\
+ &  & Vacancy & 3 & -18 & 5 & 5 & -3 & -2 & 3/6 \\
+ & Boosting & Rates & -6 & 0 & -3 & 14 & 0 & 1 & 2/6 \\
+ &  & Vacancy & -32 & -15 & 23 & -10 & 12 & 1 & 3/6 \\
+Asking price & Ridge & Rates & 367 & 49 & 56 & 202 & 44 & 0 & 0/6 \\
+ &  & Vacancy & -46 & -58 & 117 & -21 & 46 & 51 & 3/6 \\
+ & Random forest & Rates & 89 & 6 & 39 & 179 & 2 & 3 & 0/6 \\
+ &  & Vacancy & 44 & -9 & 3 & -4 & -1 & -3 & 4/6 \\
+ & Boosting & Rates & 3 & 3 & 12 & 2 & -32 & -7 & 2/6 \\
+ &  & Vacancy & 2 & -19 & -5 & 4 & -32 & -9 & 4/6 \\
+Gross yield & Ridge & Rates & 334 & 55 & 6 & 120 & 16 & -10 & 1/6 \\
+ &  & Vacancy & 3 & -11 & 29 & -2 & 50 & 30 & 2/6 \\
+ & Random forest & Rates & 3 & 9 & 50 & 124 & -33 & 12 & 1/6 \\
+ &  & Vacancy & -9 & -20 & -14 & -8 & -15 & 5 & 5/6 \\
+ & Boosting & Rates & -4 & -4 & 5 & 16 & -3 & -3 & 4/6 \\
+ &  & Vacancy & 16 & -48 & -11 & -9 & 42 & -5 & 4/6 \\
+\bottomrule
+\end{tabular}
+\end{table}

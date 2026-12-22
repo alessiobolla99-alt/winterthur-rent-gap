@@ -1,0 +1,556 @@
+typ,erhebung_art,erhebung_quelle,jahr_von,jahr_bis,geom_code,stadtkreis_bfs_nr,stadtkreis,eigentuemer_typ_nr,eigentuemer_typ,whg_zim_group_nr,whg_zim_group,n,miete_monat_netto_avg,miete_monat_netto_ci_lo,miete_monat_netto_ci_hi,ist_kleingruppe
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,gemeinde,,,0,Gesamt,1,1 Zimmer,622,1050.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,gemeinde,,,0,Gesamt,2,2 Zimmer,1372,1400.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,gemeinde,,,0,Gesamt,3,3 Zimmer,2910,1680.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,gemeinde,,,0,Gesamt,4,4 Zimmer,1349,1950.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,gemeinde,,,0,Gesamt,5,5 Zimmer,296,2560.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,gemeinde,,,0,Gesamt,6,6+ Zimmer,74,3570.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,0,Gesamt,1,1 Zimmer,236,884.3,852.6,915.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,0,Gesamt,2,2 Zimmer,908,1260.4,1238.9,1282.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,0,Gesamt,3,3 Zimmer,3822,1468.2,1454.6,1481.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,0,Gesamt,4,4 Zimmer,5656,1704.1,1691.4,1716.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,0,Gesamt,5,5 Zimmer,1608,2057.9,2028.9,2086.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,0,Gesamt,6,6+ Zimmer,397,2730.1,2640.7,2819.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,1,übrige Mietende,1,1 Zimmer,229,885.4,853.2,917.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,1,übrige Mietende,2,2 Zimmer,829,1281.7,1259.6,1303.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,1,übrige Mietende,3,3 Zimmer,3499,1490.6,1476.5,1504.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,1,übrige Mietende,4,4 Zimmer,4995,1734.3,1720.8,1747.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,1,übrige Mietende,5,5 Zimmer,1389,2117.1,2086.4,2147.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,1,übrige Mietende,6,6+ Zimmer,357,2740.2,2643.0,2837.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,2,Genossenschaften,1,1 Zimmer,7,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,2,Genossenschaften,2,2 Zimmer,79,1040.0,974.1,1105.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,2,Genossenschaften,3,3 Zimmer,323,1228.8,1188.5,1269.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,2,Genossenschaften,4,4 Zimmer,661,1463.3,1432.8,1493.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,2,Genossenschaften,5,5 Zimmer,219,1673.1,1614.0,1732.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,gemeinde,,,2,Genossenschaften,6,6+ Zimmer,40,2623.6,2511.3,2735.9,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,1,Stadt,0,Gesamt,1,1 Zimmer,237,1110.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,1,Stadt,0,Gesamt,2,2 Zimmer,361,1520.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,1,Stadt,0,Gesamt,3,3 Zimmer,674,1910.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,1,Stadt,0,Gesamt,4,4 Zimmer,301,2220.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,1,Stadt,0,Gesamt,5,5 Zimmer,65,2810.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,1,Stadt,0,Gesamt,6,6+ Zimmer,20,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,0,Gesamt,1,1 Zimmer,77,859.9,803.7,916.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,0,Gesamt,2,2 Zimmer,181,1318.4,1267.1,1369.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,0,Gesamt,3,3 Zimmer,564,1623.6,1583.0,1664.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,0,Gesamt,4,4 Zimmer,801,1846.6,1808.2,1885.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,0,Gesamt,5,5 Zimmer,246,2334.6,2253.5,2415.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,0,Gesamt,6,6+ Zimmer,80,3088.3,2859.7,3316.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,1,übrige Mietende,1,1 Zimmer,76,863.2,806.7,919.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,1,übrige Mietende,2,2 Zimmer,174,1335.7,1283.7,1387.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,1,übrige Mietende,3,3 Zimmer,560,1629.9,1589.2,1670.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,1,übrige Mietende,4,4 Zimmer,780,1858.6,1819.7,1897.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,1,übrige Mietende,5,5 Zimmer,236,2366.4,2284.0,2448.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,1,übrige Mietende,6,6+ Zimmer,74,3101.3,2851.1,3351.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,2,Genossenschaften,1,1 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,2,Genossenschaften,2,2 Zimmer,7,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,2,Genossenschaften,3,3 Zimmer,4,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,2,Genossenschaften,4,4 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,2,Genossenschaften,5,5 Zimmer,10,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,1,Stadt,2,Genossenschaften,6,6+ Zimmer,6,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,1,1 Zimmer,111,970.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,2,2 Zimmer,295,1390.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,3,3 Zimmer,737,1640.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,4,4 Zimmer,302,1880.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,5,5 Zimmer,75,2520.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,6,6+ Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,1,1 Zimmer,45,868.0,787.9,948.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,2,2 Zimmer,129,1230.7,1184.7,1276.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,3,3 Zimmer,737,1408.0,1379.7,1436.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,4,4 Zimmer,1230,1700.0,1674.7,1725.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,5,5 Zimmer,304,2113.2,2041.5,2184.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,0,Gesamt,6,6+ Zimmer,92,2681.1,2561.0,2801.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,1,übrige Mietende,1,1 Zimmer,42,874.0,791.3,956.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,1,übrige Mietende,2,2 Zimmer,115,1246.7,1198.3,1295.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,1,übrige Mietende,3,3 Zimmer,688,1410.5,1381.3,1439.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,1,übrige Mietende,4,4 Zimmer,1097,1727.1,1700.3,1753.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,1,übrige Mietende,5,5 Zimmer,256,2216.5,2141.3,2291.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,1,übrige Mietende,6,6+ Zimmer,78,2700.1,2561.2,2839.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,2,Genossenschaften,1,1 Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,2,Genossenschaften,2,2 Zimmer,14,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,2,Genossenschaften,3,3 Zimmer,49,1366.1,1253.1,1479.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,2,Genossenschaften,4,4 Zimmer,133,1438.8,1376.5,1501.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,2,Genossenschaften,5,5 Zimmer,48,1493.7,1408.2,1579.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,2,Oberwinterthur,2,Genossenschaften,6,6+ Zimmer,14,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,3,Seen,0,Gesamt,1,1 Zimmer,30,1020.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,3,Seen,0,Gesamt,2,2 Zimmer,151,1330.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,3,Seen,0,Gesamt,3,3 Zimmer,334,1640.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,3,Seen,0,Gesamt,4,4 Zimmer,213,1900.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,3,Seen,0,Gesamt,5,5 Zimmer,56,2570.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,3,Seen,0,Gesamt,6,6+ Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,0,Gesamt,1,1 Zimmer,18,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,0,Gesamt,2,2 Zimmer,89,1125.3,1068.0,1182.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,0,Gesamt,3,3 Zimmer,412,1406.4,1374.0,1438.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,0,Gesamt,4,4 Zimmer,929,1630.4,1606.4,1654.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,0,Gesamt,5,5 Zimmer,300,1930.8,1873.9,1987.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,0,Gesamt,6,6+ Zimmer,75,2842.4,2612.5,3072.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,1,übrige Mietende,1,1 Zimmer,17,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,1,übrige Mietende,2,2 Zimmer,77,1151.8,1092.4,1211.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,1,übrige Mietende,3,3 Zimmer,362,1426.5,1391.8,1461.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,1,übrige Mietende,4,4 Zimmer,788,1643.4,1616.8,1670.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,1,übrige Mietende,5,5 Zimmer,244,1999.9,1938.8,2061.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,1,übrige Mietende,6,6+ Zimmer,65,2841.7,2591.4,3091.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,2,Genossenschaften,1,1 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,2,Genossenschaften,2,2 Zimmer,12,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,2,Genossenschaften,3,3 Zimmer,50,1265.4,1190.1,1340.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,2,Genossenschaften,4,4 Zimmer,141,1556.5,1505.1,1607.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,2,Genossenschaften,5,5 Zimmer,56,1638.1,1536.6,1739.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,3,Seen,2,Genossenschaften,6,6+ Zimmer,10,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,4,Töss,0,Gesamt,1,1 Zimmer,80,1110.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,4,Töss,0,Gesamt,2,2 Zimmer,148,1370.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,4,Töss,0,Gesamt,3,3 Zimmer,232,1540.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,4,Töss,0,Gesamt,4,4 Zimmer,103,1980.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,4,Töss,0,Gesamt,5,5 Zimmer,27,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,4,Töss,0,Gesamt,6,6+ Zimmer,4,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,0,Gesamt,1,1 Zimmer,16,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,0,Gesamt,2,2 Zimmer,80,1164.7,1105.6,1223.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,0,Gesamt,3,3 Zimmer,363,1354.9,1316.6,1393.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,0,Gesamt,4,4 Zimmer,505,1603.5,1565.8,1641.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,0,Gesamt,5,5 Zimmer,123,2184.3,2112.1,2256.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,0,Gesamt,6,6+ Zimmer,23,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,1,übrige Mietende,1,1 Zimmer,16,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,1,übrige Mietende,2,2 Zimmer,76,1180.1,1120.6,1239.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,1,übrige Mietende,3,3 Zimmer,340,1374.9,1336.5,1413.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,1,übrige Mietende,4,4 Zimmer,477,1609.0,1569.5,1648.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,1,übrige Mietende,5,5 Zimmer,118,2190.2,2115.7,2264.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,1,übrige Mietende,6,6+ Zimmer,23,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,2,Genossenschaften,2,2 Zimmer,4,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,2,Genossenschaften,3,3 Zimmer,23,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,2,Genossenschaften,4,4 Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,4,Töss,2,Genossenschaften,5,5 Zimmer,5,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,5,Veltheim,0,Gesamt,1,1 Zimmer,78,1140.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,5,Veltheim,0,Gesamt,2,2 Zimmer,93,1380.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,5,Veltheim,0,Gesamt,3,3 Zimmer,198,1640.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,5,Veltheim,0,Gesamt,4,4 Zimmer,85,1870.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,5,Veltheim,0,Gesamt,5,5 Zimmer,19,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,5,Veltheim,0,Gesamt,6,6+ Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,0,Gesamt,1,1 Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,0,Gesamt,2,2 Zimmer,69,1286.8,1214.0,1359.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,0,Gesamt,3,3 Zimmer,287,1423.8,1382.3,1465.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,0,Gesamt,4,4 Zimmer,319,1682.2,1628.9,1735.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,0,Gesamt,5,5 Zimmer,92,1958.0,1811.3,2104.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,0,Gesamt,6,6+ Zimmer,34,2212.2,1898.6,2525.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,1,übrige Mietende,1,1 Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,1,übrige Mietende,2,2 Zimmer,65,1311.8,1242.1,1381.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,1,übrige Mietende,3,3 Zimmer,267,1454.7,1413.2,1496.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,1,übrige Mietende,4,4 Zimmer,294,1726.8,1673.0,1780.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,1,übrige Mietende,5,5 Zimmer,92,1958.0,1811.3,2104.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,1,übrige Mietende,6,6+ Zimmer,34,2212.2,1898.6,2525.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,2,Genossenschaften,2,2 Zimmer,4,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,2,Genossenschaften,3,3 Zimmer,20,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,5,Veltheim,2,Genossenschaften,4,4 Zimmer,25,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,1,1 Zimmer,32,910.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,2,2 Zimmer,199,1340.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,3,3 Zimmer,468,1580.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,4,4 Zimmer,189,1800.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,5,5 Zimmer,32,2400.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,6,6+ Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,1,1 Zimmer,16,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,2,2 Zimmer,104,1175.2,1112.0,1238.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,3,3 Zimmer,551,1393.3,1361.5,1425.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,4,4 Zimmer,812,1632.9,1603.3,1662.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,5,5 Zimmer,238,1995.2,1930.0,2060.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,0,Gesamt,6,6+ Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,1,übrige Mietende,1,1 Zimmer,16,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,1,übrige Mietende,2,2 Zimmer,95,1202.4,1138.1,1266.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,1,übrige Mietende,3,3 Zimmer,511,1407.3,1374.1,1440.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,1,übrige Mietende,4,4 Zimmer,724,1662.9,1631.9,1694.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,1,übrige Mietende,5,5 Zimmer,215,2036.2,1971.3,2101.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,1,übrige Mietende,6,6+ Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,2,Genossenschaften,2,2 Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,2,Genossenschaften,3,3 Zimmer,40,1215.3,1124.0,1306.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,2,Genossenschaften,4,4 Zimmer,88,1378.7,1299.4,1458.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,6,Wülflingen,2,Genossenschaften,5,5 Zimmer,23,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,1,1 Zimmer,54,890.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,2,2 Zimmer,125,1310.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,3,3 Zimmer,264,1540.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,4,4 Zimmer,156,1810.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,5,5 Zimmer,22,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,6,6+ Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,1,1 Zimmer,17,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,2,2 Zimmer,86,1087.0,1017.7,1156.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,3,3 Zimmer,449,1292.4,1258.5,1326.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,4,4 Zimmer,567,1532.3,1491.1,1573.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,5,5 Zimmer,169,1793.0,1714.8,1871.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,0,Gesamt,6,6+ Zimmer,26,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,1,übrige Mietende,1,1 Zimmer,17,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,1,übrige Mietende,2,2 Zimmer,77,1109.6,1038.3,1181.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,1,übrige Mietende,3,3 Zimmer,390,1354.9,1320.7,1389.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,1,übrige Mietende,4,4 Zimmer,451,1591.9,1546.0,1637.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,1,übrige Mietende,5,5 Zimmer,139,1875.4,1788.3,1962.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,1,übrige Mietende,6,6+ Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,2,Genossenschaften,2,2 Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,2,Genossenschaften,3,3 Zimmer,59,930.0,880.7,979.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,2,Genossenschaften,4,4 Zimmer,116,1291.9,1216.3,1367.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,2,Genossenschaften,5,5 Zimmer,30,1401.4,1319.7,1483.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2021,2023,stadtkreis,7,Mattenbach,2,Genossenschaften,6,6+ Zimmer,5,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,gemeinde,,,0,Gesamt,1,1 Zimmer,730,970.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,gemeinde,,,0,Gesamt,2,2 Zimmer,1888,1370.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,gemeinde,,,0,Gesamt,3,3 Zimmer,3590,1590.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,gemeinde,,,0,Gesamt,4,4 Zimmer,2023,1890.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,gemeinde,,,0,Gesamt,5,5 Zimmer,406,2470.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,gemeinde,,,0,Gesamt,6,6+ Zimmer,100,3490.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,0,Gesamt,1,1 Zimmer,224,843.1,815.3,871.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,0,Gesamt,2,2 Zimmer,892,1218.7,1197.3,1240.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,0,Gesamt,3,3 Zimmer,3896,1427.1,1413.8,1440.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,0,Gesamt,4,4 Zimmer,5627,1627.7,1614.9,1640.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,0,Gesamt,5,5 Zimmer,1513,2044.7,2014.9,2074.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,0,Gesamt,6,6+ Zimmer,363,2686.8,2610.5,2763.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,1,übrige Mietende,1,1 Zimmer,214,842.7,815.2,870.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,1,übrige Mietende,2,2 Zimmer,841,1228.4,1206.5,1250.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,1,übrige Mietende,3,3 Zimmer,3620,1448.1,1434.4,1461.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,1,übrige Mietende,4,4 Zimmer,4968,1662.9,1649.3,1676.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,1,übrige Mietende,5,5 Zimmer,1322,2105.8,2074.3,2137.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,1,übrige Mietende,6,6+ Zimmer,334,2699.5,2619.5,2779.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,2,Genossenschaften,1,1 Zimmer,10,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,2,Genossenschaften,2,2 Zimmer,51,1066.0,978.9,1153.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,2,Genossenschaften,3,3 Zimmer,276,1169.6,1130.8,1208.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,2,Genossenschaften,4,4 Zimmer,659,1350.1,1319.0,1381.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,2,Genossenschaften,5,5 Zimmer,191,1620.0,1560.8,1679.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,gemeinde,,,2,Genossenschaften,6,6+ Zimmer,29,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,1,Stadt,0,Gesamt,1,1 Zimmer,278,1040.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,1,Stadt,0,Gesamt,2,2 Zimmer,481,1490.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,1,Stadt,0,Gesamt,3,3 Zimmer,811,1840.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,1,Stadt,0,Gesamt,4,4 Zimmer,407,2200.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,1,Stadt,0,Gesamt,5,5 Zimmer,81,2790.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,1,Stadt,0,Gesamt,6,6+ Zimmer,31,3820.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,0,Gesamt,1,1 Zimmer,63,839.5,791.4,887.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,0,Gesamt,2,2 Zimmer,203,1286.0,1240.7,1331.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,0,Gesamt,3,3 Zimmer,677,1585.6,1548.5,1622.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,0,Gesamt,4,4 Zimmer,757,1845.4,1807.6,1883.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,0,Gesamt,5,5 Zimmer,256,2138.9,2071.8,2206.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,0,Gesamt,6,6+ Zimmer,97,2734.8,2580.9,2888.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,1,übrige Mietende,1,1 Zimmer,61,845.9,797.1,894.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,1,übrige Mietende,2,2 Zimmer,198,1289.7,1244.1,1335.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,1,übrige Mietende,3,3 Zimmer,671,1594.0,1557.2,1630.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,1,übrige Mietende,4,4 Zimmer,730,1859.8,1822.3,1897.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,1,übrige Mietende,5,5 Zimmer,230,2172.9,2100.6,2245.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,1,übrige Mietende,6,6+ Zimmer,91,2719.4,2555.1,2883.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,2,Genossenschaften,1,1 Zimmer,2,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,2,Genossenschaften,2,2 Zimmer,5,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,2,Genossenschaften,3,3 Zimmer,6,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,2,Genossenschaften,4,4 Zimmer,27,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,2,Genossenschaften,5,5 Zimmer,26,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,1,Stadt,2,Genossenschaften,6,6+ Zimmer,6,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,1,1 Zimmer,133,910.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,2,2 Zimmer,392,1350.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,3,3 Zimmer,793,1500.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,4,4 Zimmer,465,1790.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,5,5 Zimmer,107,2340.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,6,6+ Zimmer,34,2950.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,1,1 Zimmer,45,813.1,748.2,878.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,2,2 Zimmer,165,1214.0,1167.0,1261.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,3,3 Zimmer,861,1416.7,1390.7,1442.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,4,4 Zimmer,1259,1626.8,1602.8,1650.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,5,5 Zimmer,303,2091.3,2033.9,2148.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,0,Gesamt,6,6+ Zimmer,81,2445.9,2335.0,2556.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,1,übrige Mietende,1,1 Zimmer,44,823.0,758.9,887.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,1,übrige Mietende,2,2 Zimmer,157,1218.7,1169.9,1267.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,1,übrige Mietende,3,3 Zimmer,822,1420.7,1394.2,1447.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,1,übrige Mietende,4,4 Zimmer,1139,1642.0,1616.3,1667.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,1,übrige Mietende,5,5 Zimmer,251,2179.1,2122.6,2235.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,1,übrige Mietende,6,6+ Zimmer,74,2489.5,2378.3,2600.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,2,Genossenschaften,1,1 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,2,Genossenschaften,2,2 Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,2,Genossenschaften,3,3 Zimmer,39,1334.4,1213.8,1455.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,2,Genossenschaften,4,4 Zimmer,120,1476.5,1422.4,1530.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,2,Genossenschaften,5,5 Zimmer,52,1612.3,1483.8,1740.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,2,Oberwinterthur,2,Genossenschaften,6,6+ Zimmer,7,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,3,Seen,0,Gesamt,1,1 Zimmer,33,820.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,3,Seen,0,Gesamt,2,2 Zimmer,220,1320.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,3,Seen,0,Gesamt,3,3 Zimmer,437,1530.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,3,Seen,0,Gesamt,4,4 Zimmer,324,1780.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,3,Seen,0,Gesamt,5,5 Zimmer,89,2390.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,3,Seen,0,Gesamt,6,6+ Zimmer,13,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,0,Gesamt,1,1 Zimmer,25,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,0,Gesamt,2,2 Zimmer,82,1109.4,1048.6,1170.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,0,Gesamt,3,3 Zimmer,448,1389.9,1356.6,1423.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,0,Gesamt,4,4 Zimmer,1003,1621.0,1596.1,1645.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,0,Gesamt,5,5 Zimmer,247,2036.3,1967.2,2105.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,0,Gesamt,6,6+ Zimmer,57,2870.3,2649.4,3091.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,1,übrige Mietende,1,1 Zimmer,22,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,1,übrige Mietende,2,2 Zimmer,74,1129.0,1064.5,1193.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,1,übrige Mietende,3,3 Zimmer,404,1407.5,1372.0,1443.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,1,übrige Mietende,4,4 Zimmer,856,1646.0,1618.7,1673.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,1,übrige Mietende,5,5 Zimmer,226,2074.3,2000.9,2147.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,1,übrige Mietende,6,6+ Zimmer,52,2883.0,2651.7,3114.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,2,Genossenschaften,1,1 Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,2,Genossenschaften,2,2 Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,2,Genossenschaften,3,3 Zimmer,44,1241.4,1163.8,1319.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,2,Genossenschaften,4,4 Zimmer,147,1464.8,1412.7,1516.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,2,Genossenschaften,5,5 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,3,Seen,2,Genossenschaften,6,6+ Zimmer,5,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,4,Töss,0,Gesamt,1,1 Zimmer,99,1000.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,4,Töss,0,Gesamt,2,2 Zimmer,211,1310.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,4,Töss,0,Gesamt,3,3 Zimmer,354,1500.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,4,Töss,0,Gesamt,4,4 Zimmer,175,1930.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,4,Töss,0,Gesamt,5,5 Zimmer,43,2300.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,4,Töss,0,Gesamt,6,6+ Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,0,Gesamt,1,1 Zimmer,26,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,0,Gesamt,2,2 Zimmer,80,1135.3,1069.6,1201.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,0,Gesamt,3,3 Zimmer,389,1266.0,1232.8,1299.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,0,Gesamt,4,4 Zimmer,452,1477.3,1438.1,1516.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,0,Gesamt,5,5 Zimmer,175,2164.7,2074.3,2255.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,0,Gesamt,6,6+ Zimmer,24,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,1,übrige Mietende,1,1 Zimmer,25,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,1,übrige Mietende,2,2 Zimmer,77,1144.9,1079.0,1210.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,1,übrige Mietende,3,3 Zimmer,358,1279.8,1244.3,1315.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,1,übrige Mietende,4,4 Zimmer,434,1489.6,1449.6,1529.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,1,übrige Mietende,5,5 Zimmer,175,2164.7,2074.3,2255.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,1,übrige Mietende,6,6+ Zimmer,24,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,2,Genossenschaften,1,1 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,2,Genossenschaften,2,2 Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,2,Genossenschaften,3,3 Zimmer,31,1111.5,1050.5,1172.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,4,Töss,2,Genossenschaften,4,4 Zimmer,18,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,5,Veltheim,0,Gesamt,1,1 Zimmer,71,1010.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,5,Veltheim,0,Gesamt,2,2 Zimmer,139,1330.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,5,Veltheim,0,Gesamt,3,3 Zimmer,261,1570.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,5,Veltheim,0,Gesamt,4,4 Zimmer,129,1990.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,5,Veltheim,0,Gesamt,5,5 Zimmer,16,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,5,Veltheim,0,Gesamt,6,6+ Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,0,Gesamt,1,1 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,0,Gesamt,2,2 Zimmer,70,1204.7,1140.3,1269.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,0,Gesamt,3,3 Zimmer,298,1355.7,1312.3,1399.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,0,Gesamt,4,4 Zimmer,362,1586.0,1533.4,1638.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,0,Gesamt,5,5 Zimmer,108,1973.8,1854.3,2093.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,0,Gesamt,6,6+ Zimmer,24,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,1,übrige Mietende,1,1 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,1,übrige Mietende,2,2 Zimmer,64,1219.9,1154.3,1285.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,1,übrige Mietende,3,3 Zimmer,277,1391.8,1347.8,1435.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,1,übrige Mietende,4,4 Zimmer,309,1677.8,1624.3,1731.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,1,übrige Mietende,5,5 Zimmer,96,2090.9,1980.0,2201.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,1,übrige Mietende,6,6+ Zimmer,24,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,2,Genossenschaften,2,2 Zimmer,6,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,2,Genossenschaften,3,3 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,2,Genossenschaften,4,4 Zimmer,53,1055.5,1002.2,1108.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,5,Veltheim,2,Genossenschaften,5,5 Zimmer,12,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,1,1 Zimmer,47,840.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,2,2 Zimmer,301,1340.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,3,3 Zimmer,601,1530.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,4,4 Zimmer,327,1760.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,5,5 Zimmer,40,2260.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,6,6+ Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,1,1 Zimmer,13,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,2,2 Zimmer,104,1151.0,1095.2,1206.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,3,3 Zimmer,543,1388.8,1357.4,1420.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,4,4 Zimmer,875,1539.2,1509.5,1568.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,5,5 Zimmer,172,1827.6,1764.2,1891.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,0,Gesamt,6,6+ Zimmer,38,3290.0,3010.4,3569.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,1,übrige Mietende,1,1 Zimmer,12,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,1,übrige Mietende,2,2 Zimmer,98,1160.9,1103.0,1218.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,1,übrige Mietende,3,3 Zimmer,511,1397.0,1364.7,1429.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,1,übrige Mietende,4,4 Zimmer,783,1567.0,1536.2,1597.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,1,übrige Mietende,5,5 Zimmer,151,1857.2,1790.0,1924.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,1,übrige Mietende,6,6+ Zimmer,32,3320.6,2997.5,3643.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,2,Genossenschaften,1,1 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,2,Genossenschaften,2,2 Zimmer,6,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,2,Genossenschaften,3,3 Zimmer,32,1247.4,1132.1,1362.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,2,Genossenschaften,4,4 Zimmer,92,1288.6,1205.2,1372.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,2,Genossenschaften,5,5 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,6,Wülflingen,2,Genossenschaften,6,6+ Zimmer,6,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,1,1 Zimmer,69,860.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,2,2 Zimmer,144,1270.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,3,3 Zimmer,328,1490.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,4,4 Zimmer,196,1790.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,5,5 Zimmer,30,2530.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,6,6+ Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,1,1 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,2,2 Zimmer,97,1094.6,1028.6,1160.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,3,3 Zimmer,407,1257.2,1222.2,1292.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,4,4 Zimmer,664,1452.1,1411.2,1493.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,5,5 Zimmer,187,1815.0,1731.5,1898.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,0,Gesamt,6,6+ Zimmer,22,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,1,übrige Mietende,1,1 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,1,übrige Mietende,2,2 Zimmer,89,1106.4,1038.3,1174.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,1,übrige Mietende,3,3 Zimmer,352,1315.5,1279.5,1351.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,1,übrige Mietende,4,4 Zimmer,504,1525.8,1477.9,1573.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,1,übrige Mietende,5,5 Zimmer,140,1910.5,1808.9,2012.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,1,übrige Mietende,6,6+ Zimmer,17,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,2,Genossenschaften,2,2 Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,2,Genossenschaften,3,3 Zimmer,55,937.2,881.0,993.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,2,Genossenschaften,4,4 Zimmer,160,1208.8,1145.0,1272.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,2,Genossenschaften,5,5 Zimmer,47,1522.9,1425.9,1619.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2019,2021,stadtkreis,7,Mattenbach,2,Genossenschaften,6,6+ Zimmer,5,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,gemeinde,,,0,Gesamt,1,1 Zimmer,850,950.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,gemeinde,,,0,Gesamt,2,2 Zimmer,1939,1350.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,gemeinde,,,0,Gesamt,3,3 Zimmer,3678,1560.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,gemeinde,,,0,Gesamt,4,4 Zimmer,2295,1890.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,gemeinde,,,0,Gesamt,5,5 Zimmer,474,2390.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,gemeinde,,,0,Gesamt,6,6+ Zimmer,142,3270.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,0,Gesamt,1,1 Zimmer,234,815.6,788.1,843.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,0,Gesamt,2,2 Zimmer,884,1170.2,1148.7,1191.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,0,Gesamt,3,3 Zimmer,3510,1383.4,1369.6,1397.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,0,Gesamt,4,4 Zimmer,5288,1595.6,1582.1,1609.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,0,Gesamt,5,5 Zimmer,1572,2005.6,1972.3,2039.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,0,Gesamt,6,6+ Zimmer,370,2487.0,2398.2,2575.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,1,übrige Mietende,1,1 Zimmer,225,818.6,790.8,846.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,1,übrige Mietende,2,2 Zimmer,840,1183.4,1161.3,1205.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,1,übrige Mietende,3,3 Zimmer,3239,1402.9,1388.5,1417.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,1,übrige Mietende,4,4 Zimmer,4636,1635.5,1621.2,1649.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,1,übrige Mietende,5,5 Zimmer,1325,2085.9,2049.6,2122.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,1,übrige Mietende,6,6+ Zimmer,338,2521.4,2426.1,2616.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,2,Genossenschaften,1,1 Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,2,Genossenschaften,2,2 Zimmer,44,952.4,882.2,1022.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,2,Genossenschaften,3,3 Zimmer,271,1156.3,1116.5,1196.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,2,Genossenschaften,4,4 Zimmer,652,1295.4,1267.0,1323.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,2,Genossenschaften,5,5 Zimmer,247,1545.1,1497.2,1593.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,gemeinde,,,2,Genossenschaften,6,6+ Zimmer,32,2086.2,1991.0,2181.4,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,1,Stadt,0,Gesamt,1,1 Zimmer,321,1070.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,1,Stadt,0,Gesamt,2,2 Zimmer,496,1480.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,1,Stadt,0,Gesamt,3,3 Zimmer,722,1800.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,1,Stadt,0,Gesamt,4,4 Zimmer,437,2190.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,1,Stadt,0,Gesamt,5,5 Zimmer,88,2720.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,1,Stadt,0,Gesamt,6,6+ Zimmer,33,3690.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,0,Gesamt,1,1 Zimmer,74,812.8,755.2,870.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,0,Gesamt,2,2 Zimmer,204,1234.0,1187.7,1280.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,0,Gesamt,3,3 Zimmer,600,1552.4,1512.9,1591.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,0,Gesamt,4,4 Zimmer,744,1798.5,1756.4,1840.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,0,Gesamt,5,5 Zimmer,237,2203.5,2108.8,2298.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,0,Gesamt,6,6+ Zimmer,87,2757.4,2504.7,3010.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,1,übrige Mietende,1,1 Zimmer,74,812.8,755.2,870.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,1,übrige Mietende,2,2 Zimmer,201,1235.4,1188.3,1282.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,1,übrige Mietende,3,3 Zimmer,578,1571.0,1531.5,1610.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,1,übrige Mietende,4,4 Zimmer,716,1816.5,1773.9,1859.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,1,übrige Mietende,5,5 Zimmer,214,2278.6,2179.8,2377.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,1,übrige Mietende,6,6+ Zimmer,87,2757.4,2504.7,3010.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,2,Genossenschaften,2,2 Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,2,Genossenschaften,3,3 Zimmer,22,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,2,Genossenschaften,4,4 Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,1,Stadt,2,Genossenschaften,5,5 Zimmer,23,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,1,1 Zimmer,140,840.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,2,2 Zimmer,369,1320.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,3,3 Zimmer,800,1490.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,4,4 Zimmer,524,1810.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,5,5 Zimmer,131,2270.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,6,6+ Zimmer,41,2650.0,,,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,1,1 Zimmer,36,866.4,799.9,932.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,2,2 Zimmer,163,1168.0,1126.1,1210.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,3,3 Zimmer,741,1379.2,1351.5,1406.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,4,4 Zimmer,1162,1614.2,1587.9,1640.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,5,5 Zimmer,327,1885.4,1824.4,1946.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,0,Gesamt,6,6+ Zimmer,133,2322.7,2236.7,2408.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,1,übrige Mietende,1,1 Zimmer,36,866.4,799.9,932.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,1,übrige Mietende,2,2 Zimmer,152,1175.8,1131.8,1219.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,1,übrige Mietende,3,3 Zimmer,687,1385.0,1355.7,1414.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,1,übrige Mietende,4,4 Zimmer,1025,1632.9,1604.0,1661.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,1,übrige Mietende,5,5 Zimmer,243,1990.6,1920.8,2060.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,1,übrige Mietende,6,6+ Zimmer,108,2353.1,2252.2,2454.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,2,Genossenschaften,2,2 Zimmer,11,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,2,Genossenschaften,3,3 Zimmer,54,1303.9,1235.2,1372.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,2,Genossenschaften,4,4 Zimmer,137,1462.6,1418.2,1507.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,2,Genossenschaften,5,5 Zimmer,84,1540.8,1459.6,1622.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,2,Oberwinterthur,2,Genossenschaften,6,6+ Zimmer,25,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,3,Seen,0,Gesamt,1,1 Zimmer,43,830.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,3,Seen,0,Gesamt,2,2 Zimmer,222,1300.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,3,Seen,0,Gesamt,3,3 Zimmer,472,1490.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,3,Seen,0,Gesamt,4,4 Zimmer,373,1770.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,3,Seen,0,Gesamt,5,5 Zimmer,106,2350.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,3,Seen,0,Gesamt,6,6+ Zimmer,19,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,0,Gesamt,1,1 Zimmer,23,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,0,Gesamt,2,2 Zimmer,85,1134.6,1070.0,1199.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,0,Gesamt,3,3 Zimmer,446,1350.8,1318.7,1383.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,0,Gesamt,4,4 Zimmer,830,1560.9,1534.4,1587.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,0,Gesamt,5,5 Zimmer,329,2003.7,1936.6,2070.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,0,Gesamt,6,6+ Zimmer,51,2883.7,2525.7,3241.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,1,übrige Mietende,1,1 Zimmer,20,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,1,übrige Mietende,2,2 Zimmer,76,1153.5,1084.6,1222.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,1,übrige Mietende,3,3 Zimmer,399,1358.7,1324.5,1392.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,1,übrige Mietende,4,4 Zimmer,700,1593.1,1564.0,1622.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,1,übrige Mietende,5,5 Zimmer,267,2109.6,2034.4,2184.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,1,übrige Mietende,6,6+ Zimmer,51,2883.7,2525.7,3241.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,2,Genossenschaften,1,1 Zimmer,3,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,2,Genossenschaften,2,2 Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,2,Genossenschaften,3,3 Zimmer,47,1286.5,1193.9,1379.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,2,Genossenschaften,4,4 Zimmer,130,1381.5,1330.6,1432.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,3,Seen,2,Genossenschaften,5,5 Zimmer,62,1565.7,1492.1,1639.2,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,4,Töss,0,Gesamt,1,1 Zimmer,104,940.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,4,Töss,0,Gesamt,2,2 Zimmer,199,1270.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,4,Töss,0,Gesamt,3,3 Zimmer,386,1500.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,4,Töss,0,Gesamt,4,4 Zimmer,196,1840.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,4,Töss,0,Gesamt,5,5 Zimmer,44,2200.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,4,Töss,0,Gesamt,6,6+ Zimmer,6,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,0,Gesamt,1,1 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,0,Gesamt,2,2 Zimmer,89,1040.7,977.4,1104.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,0,Gesamt,3,3 Zimmer,392,1223.4,1192.0,1254.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,0,Gesamt,4,4 Zimmer,442,1510.2,1473.6,1546.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,0,Gesamt,5,5 Zimmer,177,2150.1,2043.5,2256.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,0,Gesamt,6,6+ Zimmer,12,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,1,übrige Mietende,1,1 Zimmer,21,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,1,übrige Mietende,2,2 Zimmer,85,1049.6,984.2,1115.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,1,übrige Mietende,3,3 Zimmer,378,1224.9,1193.2,1256.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,1,übrige Mietende,4,4 Zimmer,424,1527.5,1490.6,1564.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,1,übrige Mietende,5,5 Zimmer,173,2159.2,2051.4,2267.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,1,übrige Mietende,6,6+ Zimmer,12,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,2,Genossenschaften,2,2 Zimmer,4,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,2,Genossenschaften,3,3 Zimmer,14,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,2,Genossenschaften,4,4 Zimmer,18,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,4,Töss,2,Genossenschaften,5,5 Zimmer,4,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,5,Veltheim,0,Gesamt,1,1 Zimmer,92,910.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,5,Veltheim,0,Gesamt,2,2 Zimmer,169,1320.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,5,Veltheim,0,Gesamt,3,3 Zimmer,280,1540.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,5,Veltheim,0,Gesamt,4,4 Zimmer,145,1920.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,5,Veltheim,0,Gesamt,5,5 Zimmer,17,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,5,Veltheim,0,Gesamt,6,6+ Zimmer,16,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,0,Gesamt,1,1 Zimmer,27,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,0,Gesamt,2,2 Zimmer,90,1150.1,1092.4,1207.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,0,Gesamt,3,3 Zimmer,272,1408.8,1362.3,1455.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,0,Gesamt,4,4 Zimmer,348,1584.5,1526.9,1642.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,0,Gesamt,5,5 Zimmer,104,1831.5,1707.2,1955.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,0,Gesamt,6,6+ Zimmer,30,2350.0,2145.7,2554.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,1,übrige Mietende,1,1 Zimmer,27,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,1,übrige Mietende,2,2 Zimmer,89,1151.2,1092.9,1209.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,1,übrige Mietende,3,3 Zimmer,237,1461.3,1413.4,1509.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,1,übrige Mietende,4,4 Zimmer,295,1671.6,1609.3,1734.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,1,übrige Mietende,5,5 Zimmer,92,1937.5,1812.9,2062.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,1,übrige Mietende,6,6+ Zimmer,30,2350.0,2145.7,2554.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,2,Genossenschaften,2,2 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,2,Genossenschaften,3,3 Zimmer,35,1049.0,955.0,1143.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,2,Genossenschaften,4,4 Zimmer,53,1120.2,1071.1,1169.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,5,Veltheim,2,Genossenschaften,5,5 Zimmer,12,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,1,1 Zimmer,57,840.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,2,2 Zimmer,321,1310.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,3,3 Zimmer,627,1520.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,4,4 Zimmer,393,1800.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,5,5 Zimmer,52,2300.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,6,6+ Zimmer,18,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,1,1 Zimmer,20,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,2,2 Zimmer,116,1147.1,1086.4,1207.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,3,3 Zimmer,506,1341.9,1307.8,1376.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,4,4 Zimmer,973,1542.1,1513.4,1570.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,5,5 Zimmer,207,1943.0,1883.9,2002.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,0,Gesamt,6,6+ Zimmer,30,2214.3,2055.9,2372.7,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,1,übrige Mietende,1,1 Zimmer,19,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,1,übrige Mietende,2,2 Zimmer,110,1164.6,1102.0,1227.2,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,1,übrige Mietende,3,3 Zimmer,476,1350.2,1314.5,1385.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,1,übrige Mietende,4,4 Zimmer,876,1568.4,1538.5,1598.3,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,1,übrige Mietende,5,5 Zimmer,177,1965.6,1899.5,2031.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,1,übrige Mietende,6,6+ Zimmer,28,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,2,Genossenschaften,1,1 Zimmer,1,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,2,Genossenschaften,2,2 Zimmer,6,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,2,Genossenschaften,3,3 Zimmer,30,1194.7,1119.3,1270.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,2,Genossenschaften,4,4 Zimmer,97,1306.7,1226.0,1387.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,2,Genossenschaften,5,5 Zimmer,30,1787.8,1697.7,1877.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,6,Wülflingen,2,Genossenschaften,6,6+ Zimmer,2,,,,True
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,1,1 Zimmer,93,860.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,2,2 Zimmer,162,1260.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,3,3 Zimmer,389,1470.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,4,4 Zimmer,227,1850.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,5,5 Zimmer,36,2410.0,,,False
+Angebotsmieten,Insersationsdaten,ImmoCompass AG,2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,6,6+ Zimmer,9,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,1,1 Zimmer,29,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,2,2 Zimmer,95,1056.0,993.9,1118.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,3,3 Zimmer,421,1238.8,1200.9,1276.6,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,4,4 Zimmer,656,1376.1,1340.4,1411.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,5,5 Zimmer,183,1914.1,1811.3,2016.9,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,0,Gesamt,6,6+ Zimmer,19,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,1,übrige Mietende,1,1 Zimmer,24,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,1,übrige Mietende,2,2 Zimmer,87,1093.7,1032.0,1155.5,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,1,übrige Mietende,3,3 Zimmer,367,1292.4,1252.5,1332.4,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,1,übrige Mietende,4,4 Zimmer,486,1452.1,1412.2,1492.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,1,übrige Mietende,5,5 Zimmer,151,1978.4,1863.7,2093.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,1,übrige Mietende,6,6+ Zimmer,14,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,2,Genossenschaften,1,1 Zimmer,5,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,2,Genossenschaften,2,2 Zimmer,8,,,,True
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,2,Genossenschaften,3,3 Zimmer,54,909.3,857.5,961.1,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,2,Genossenschaften,4,4 Zimmer,170,1133.5,1071.1,1196.0,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,2,Genossenschaften,5,5 Zimmer,32,1562.5,1404.2,1720.8,False
+Bestandsmieten,Stichprobe,Strukturerhebung (SE),2017,2019,stadtkreis,7,Mattenbach,2,Genossenschaften,6,6+ Zimmer,5,,,,True

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Robustness: in how many checks adding the rates (7 checks) or the vacancy rate (5 checks) lowers the test error of each model. The checks are: the main specification, re-fitting every year, last year's values, each rate alone, all flats per district, and default instead of tuned settings; the full table is in the repository (\texttt{results/tables/tab6\_robustness.tex}).}
+\small
+\setlength{\tabcolsep}{4pt}
+\label{tab:robustness}
+\begin{tabular}{lllllll}
+\toprule
+ & \multicolumn{2}{c}{Asking rent} & \multicolumn{2}{c}{Asking price} & \multicolumn{2}{c}{Gross yield} \\
+ & Rates & Vacancy & Rates & Vacancy & Rates & Vacancy \\
+Model &  &  &  &  &  &  \\
+\midrule
+Ridge & 4 of 7 & 5 of 5 & 0 of 7 & 1 of 5 & 5 of 7 & 1 of 5 \\
+Random forest & 1 of 7 & 5 of 5 & 1 of 7 & 4 of 5 & 5 of 7 & 3 of 5 \\
+Boosting & 0 of 7 & 1 of 5 & 5 of 7 & 4 of 5 & 6 of 7 & 2 of 5 \\
+\bottomrule
+\end{tabular}
+\end{table}

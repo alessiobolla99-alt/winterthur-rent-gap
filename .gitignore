@@ -1,0 +1,29 @@
+# Not for the repository
+
+# Python caches, virtual environments, notebook autosaves
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Editor and system files
+.DS_Store
+.vscode/
+.idea/
+
+# Intermediate files of pdflatex and bibtex. The finished paper is committed as
+# paper.pdf (repository root) and the slides as presentation/slides.pdf.
+*.aux
+*.bbl
+*.blg
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+paper/paper.pdf
+
+# The SIAM class and bibliography style, which SIAM's licence keeps out of the repository
+# (the README says where to get them).
+paper/siamart171218.cls
+paper/siamplain.bst

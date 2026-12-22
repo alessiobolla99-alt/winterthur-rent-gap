@@ -1,0 +1,233 @@
+{
+  "ridge": {
+    "log_rent": {
+      "trend": {
+        "settings": {
+          "alpha": 0.31622776601683794
+        },
+        "cv_rmse": 0.03826753210201644
+      },
+      "trend+rates": {
+        "settings": {
+          "alpha": 3.1622776601683795
+        },
+        "cv_rmse": 0.07383683355895698
+      },
+      "trend+vacancy": {
+        "settings": {
+          "alpha": 0.31622776601683794
+        },
+        "cv_rmse": 0.038057208570532394
+      }
+    },
+    "log_price": {
+      "trend": {
+        "settings": {
+          "alpha": 0.001
+        },
+        "cv_rmse": 0.07426154346282526
+      },
+      "trend+rates": {
+        "settings": {
+          "alpha": 3.1622776601683795
+        },
+        "cv_rmse": 0.11959775090539437
+      },
+      "trend+vacancy": {
+        "settings": {
+          "alpha": 0.001
+        },
+        "cv_rmse": 0.07077190390774177
+      }
+    },
+    "gross_yield": {
+      "trend": {
+        "settings": {
+          "alpha": 3.1622776601683795
+        },
+        "cv_rmse": 0.2606406071724823
+      },
+      "trend+rates": {
+        "settings": {
+          "alpha": 10.0
+        },
+        "cv_rmse": 0.37923572815076495
+      },
+      "trend+vacancy": {
+        "settings": {
+          "alpha": 10.0
+        },
+        "cv_rmse": 0.26778271113507274
+      }
+    }
+  },
+  "random_forest": {
+    "log_rent": {
+      "trend": {
+        "settings": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "cv_rmse": 0.03674076477872917
+      },
+      "trend+rates": {
+        "settings": {
+          "max_depth": 6,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "cv_rmse": 0.043239899347656895
+      },
+      "trend+vacancy": {
+        "settings": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 1.0
+        },
+        "cv_rmse": 0.03666880786583719
+      }
+    },
+    "log_price": {
+      "trend": {
+        "settings": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 1.0
+        },
+        "cv_rmse": 0.09761247431163061
+      },
+      "trend+rates": {
+        "settings": {
+          "max_depth": 6,
+          "min_samples_leaf": 1,
+          "max_features": 1.0
+        },
+        "cv_rmse": 0.12782346115566393
+      },
+      "trend+vacancy": {
+        "settings": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "cv_rmse": 0.0971460105793392
+      }
+    },
+    "gross_yield": {
+      "trend": {
+        "settings": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "cv_rmse": 0.2811552342936911
+      },
+      "trend+rates": {
+        "settings": {
+          "max_depth": 6,
+          "min_samples_leaf": 1,
+          "max_features": 1.0
+        },
+        "cv_rmse": 0.3399024599061181
+      },
+      "trend+vacancy": {
+        "settings": {
+          "max_depth": null,
+          "min_samples_leaf": 1,
+          "max_features": 0.5
+        },
+        "cv_rmse": 0.26038475975143144
+      }
+    }
+  },
+  "boosting": {
+    "log_rent": {
+      "trend": {
+        "settings": {
+          "learning_rate": 0.05,
+          "max_depth": 2,
+          "max_iter": 300,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.03541758656143623
+      },
+      "trend+rates": {
+        "settings": {
+          "learning_rate": 0.05,
+          "max_depth": 2,
+          "max_iter": 300,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.036105878399303584
+      },
+      "trend+vacancy": {
+        "settings": {
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "max_iter": 300,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.03447652308181018
+      }
+    },
+    "log_price": {
+      "trend": {
+        "settings": {
+          "learning_rate": 0.1,
+          "max_depth": 2,
+          "max_iter": 300,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.09516507427920304
+      },
+      "trend+rates": {
+        "settings": {
+          "learning_rate": 0.1,
+          "max_depth": 2,
+          "max_iter": 100,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.09715726714400441
+      },
+      "trend+vacancy": {
+        "settings": {
+          "learning_rate": 0.05,
+          "max_depth": 2,
+          "max_iter": 300,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.0912499279336296
+      }
+    },
+    "gross_yield": {
+      "trend": {
+        "settings": {
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "max_iter": 100,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.29072651287831064
+      },
+      "trend+rates": {
+        "settings": {
+          "learning_rate": 0.1,
+          "max_depth": 2,
+          "max_iter": 100,
+          "min_samples_leaf": 3
+        },
+        "cv_rmse": 0.29564483728520957
+      },
+      "trend+vacancy": {
+        "settings": {
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "max_iter": 300,
+          "min_samples_leaf": 6
+        },
+        "cv_rmse": 0.25661412227969355
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Cross-validation RMSE (validation years 2019--2022, each predicted from earlier years only) with the chosen hyperparameters, in log points $\times 100$ for rents and prices and percentage points for the yield. The grids and the chosen values are in the repository (\texttt{results/chosen\_settings.json}).}
+\small
+\setlength{\tabcolsep}{4pt}
+\label{tab:cv}
+\begin{tabular}{llrrr}
+\toprule
+ &  & Trend only & Trend + rates & Trend + vacancy \\
+Target & Model &  &  &  \\
+\midrule
+Asking rent & Ridge & 3.83 & 7.38 & 3.81 \\
+ & Random forest & 3.67 & 4.32 & 3.67 \\
+ & Boosting & 3.54 & 3.61 & 3.45 \\
+Asking price & Ridge & 7.43 & 11.96 & 7.08 \\
+ & Random forest & 9.76 & 12.78 & 9.71 \\
+ & Boosting & 9.52 & 9.72 & 9.12 \\
+Gross yield & Ridge & 0.26 & 0.38 & 0.27 \\
+ & Random forest & 0.28 & 0.34 & 0.26 \\
+ & Boosting & 0.29 & 0.30 & 0.26 \\
+\bottomrule
+\end{tabular}
+\end{table}

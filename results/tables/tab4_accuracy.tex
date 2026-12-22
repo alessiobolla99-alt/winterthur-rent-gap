@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Test RMSE (2023--2024, all models fitted on 2016--2022), in log points $\times 100$ for rents and prices and percentage points for the yield, for the last-value benchmark and each model with each set of inputs. Errors by year and skill scores are in the repository (\texttt{results/tables/tab4\_accuracy\_full.tex}).}
+\small
+\setlength{\tabcolsep}{4pt}
+\label{tab:accuracy}
+\begin{tabular}{llrrrr}
+\toprule
+ &  & Last value & Trend only & Trend + rates & Trend + vacancy \\
+Target & Model &  &  &  &  \\
+\midrule
+Asking rent & Ridge & 8.50 & 7.79 & 7.55 & 7.11 \\
+ & Random forest & 8.50 & 8.59 & 9.04 & 8.49 \\
+ & Boosting & 8.50 & 8.08 & 8.10 & 8.22 \\
+Asking price & Ridge & 15.27 & 8.24 & 8.97 & 10.05 \\
+ & Random forest & 15.27 & 9.92 & 10.06 & 9.81 \\
+ & Boosting & 15.27 & 11.12 & 10.00 & 9.97 \\
+Gross yield & Ridge & 0.43 & 0.38 & 0.38 & 0.44 \\
+ & Random forest & 0.43 & 0.28 & 0.27 & 0.28 \\
+ & Boosting & 0.43 & 0.29 & 0.29 & 0.31 \\
+\bottomrule
+\end{tabular}
+\end{table}

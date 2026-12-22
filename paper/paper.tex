@@ -1,0 +1,497 @@
+% Winterthur rent-gap project: the paper (Advanced Data Analytics, HEC Lausanne, 2026).
+% Typeset with SIAM's siamart171218 class, which is fetched separately (README.md, section
+% "Rebuilding the paper"). Figures are read from ../figures and tables from ../results/tables;
+% the notebooks in ../code write both.
+\documentclass{siamart171218}
+
+\usepackage{graphicx,booktabs}
+\usepackage{microtype}
+% Figures and tables sit in ../figures and ../results/tables in the repository, and in figures/
+% and tables/ next to this file in the Overleaf upload; both layouts work.
+\graphicspath{{../figures/}{figures/}}
+\IfFileExists{../results/tables/tab4_accuracy.tex}
+  {\newcommand{\tabledir}{../results/tables/}}{\newcommand{\tabledir}{tables/}}
+
+\headers{Rents, rates and vacancy in Winterthur}{A. Bolla}
+
+\title{Market Rents, Sitting-Tenant Rents and Interest Rates:
+  Evidence from Winterthur, 2016--2024\thanks{Semester project,
+  Advanced Data Analytics, HEC Lausanne, autumn 2026. Repository with all code and data:
+  \url{https://github.com/alessiobolla99-alt/winterthur-rent-gap}.}}
+
+\author{Alessio Bolla\thanks{HEC Lausanne, University of Lausanne
+  (\email{alessio.bolla@unil.ch}).}}
+
+\ifpdf
+\hypersetup{
+  pdftitle={Market Rents, Sitting-Tenant Rents and Interest Rates in Winterthur},
+  pdfauthor={A. Bolla}
+}
+\fi
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+  In Winterthur, flats advertised for rent cost about 16\% more than sitting tenants pay for
+  flats of the same size, and about 40\% more than cooperative tenants pay. This paper measures
+  that gap by district, flat size and owner type, and asks whether asking rents, asking prices
+  and the gross rental yield move with mortgage rates and vacancy in a way that helps forecast
+  them. Using listings data for seven districts, older and new flats, 2016--2024, I compare
+  ridge regression, a random forest, gradient boosting and a Gaussian process, each with a trend
+  only, with the trend plus the 5-year mortgage rate and the 10-year Confederation yield, and
+  with the trend plus the city's vacancy rate. The models are tuned on 2016--2022 and tested on
+  2023--2024. The gap between asking and sitting-tenant rents barely moved between 2017--2019
+  and 2021--2023. The interest rates do not improve the forecasts in a way that survives the
+  checks: across models, targets and the six one-year-ahead forecast years, they lower the error
+  in 13 of 54 cases, and every gain in the test years is matched by losses in the validation
+  years. Everything the models can learn about rates comes from a single year, 2022: ridge
+  extrapolates a slope learned from that year, and the trees, which cannot extrapolate, treat
+  any higher rate as 2022. The vacancy rate is the more promising input for asking rents, which
+  rose 10\% in 2023--2024 as vacancy fell to 0.14\%, but two test years cannot establish it.
+\end{abstract}
+
+\begin{keywords}
+  rents, house prices, rental yield, interest rates, vacancy, forecasting, Gaussian processes, Switzerland
+\end{keywords}
+
+
+\section{Introduction}
+\label{sec:intro}
+
+Winterthur, Switzerland's sixth-largest city, has a tight rental market. Its vacancy rate, the
+share of flats standing empty on 1 June, fell from 0.75\% in 2019 to 0.14\% in 2024. Over the
+same years, Swiss interest rates went from negative to positive: the 5-year fixed mortgage rate
+for new loans doubled from 1.09\% in 2021 to 2.20\% in 2022 and reached 2.79\% in 2023
+(\cref{fig:market}). Asking rents for advertised flats, almost flat from 2016 to 2022 (+4\%),
+rose by another 10\% in the next two years; asking prices rose by 39\% over the whole period,
+so the gross rental yield (a year's asking rent divided by the asking price) fell from 3.5\%
+to 2.8\% and then stopped falling.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig1_market.pdf}
+  \caption{The Winterthur housing market. (a) Median asking rent and asking price per m$^2$ in
+    the whole city, all flats, 2016 = 100. (b) The gross yield, with the monthly 5-year mortgage
+    rate and 10-year Confederation yield. (c) The vacancy rate on 1 June. Shaded: the test years
+    2023--2024.}
+  \label{fig:market}
+\end{figure}
+
+Two prices matter to a tenant. A household that moves pays the \emph{asking rent}, set by the
+market today. A household that stays pays the \emph{sitting-tenant rent}, set by a contract
+that may be many years old and that, under Swiss tenancy law, can be raised mainly when the
+mortgage reference rate or the landlord's costs rise \cite{bwo_reference_rate}. When the market
+tightens, the two drift apart, and the gap becomes a cost of moving.
+
+This paper does two things. First, it measures the gap between asking rents and sitting-tenant
+rents in Winterthur by district, flat size and owner type (cooperative or other), for three
+three-year windows from 2017 to 2023. Second, it asks whether asking rents, asking prices and
+the gross yield move with mortgage rates and vacancy in a way that improves forecasts out of
+sample, beyond a simple trend. The answer to the second question is mostly no; the reasons are
+as informative as the answer.
+
+Section~2 states the question and relates it to the literature. Section~3
+describes the method, section~4 the data and how they were cleaned, and
+section~5 the implementation. Section~6 presents the results and
+section~7 concludes.
+
+
+\section{The research question and the relevant literature}
+\label{sec:question}
+
+\textbf{Question.} \emph{How large is the gap between asking rents for advertised flats and the
+rents paid by sitting tenants in Winterthur, and do asking rents, asking prices and the gross
+rental yield move with mortgage rates and vacancy, in a way that improves their forecasts
+beyond a trend?}
+
+\textbf{Why rates should matter.} In the stock-flow model of \cite{dipasquale1992}, the price of
+housing is the capitalised value of its rent, so a lower interest rate raises prices relative to
+rents and lowers the yield; it also makes new construction more profitable, which, with a lag,
+adds supply and eases rents. A user-cost view \cite{himmelberg2005} gives the same first
+prediction: the rent-to-price ratio should track the cost of financing a purchase. Rents and
+prices are linked in the long run \cite{gallin2008}, but most of the short-run movement of the
+rent--price ratio comes from changes in expected returns and risk premia rather than in expected
+rent growth \cite{campbell2009}.
+
+\textbf{Why vacancy should matter.} Vacancy measures how much slack there is in the rental market.
+In the same stock-flow framework, rents adjust towards the level that clears the market, so a
+falling vacancy rate should come with rising asking rents, and the asking rent is the price that
+reacts first.
+
+\textbf{Why this is hard to test here.} Both channels work through a single interest rate and a
+single city-wide vacancy rate per year. The data cover nine years, of which seven are used for
+training, and the rates rose only once, in 2022. The forecasting setup of this paper is
+therefore deliberately strict: if mortgage rates or vacancy carry useful information, a model
+that is given them should forecast the test years better than the same model without them
+\cite{tashman2000}. If they do not, that is the finding.
+
+
+\section{The methodology applied}
+\label{sec:method}
+
+\subsection{Targets and inputs}
+Three targets are modelled separately: the log median asking rent, the log median asking price
+and the gross yield. Each model is fitted with three sets of inputs:
+\begin{itemize}
+  \item \textbf{trend only}: district and flat age (one-hot, giving each cell its own level) and
+    the year (a common linear trend);
+  \item \textbf{trend + rates}: the same plus the 5-year mortgage rate and the 10-year
+    Confederation yield of the year;
+  \item \textbf{trend + vacancy}: the same plus Winterthur's vacancy rate on 1 June of the year.
+\end{itemize}
+The rates and vacancy enter with their values \emph{in the year being predicted}. The forecasts
+are therefore conditional on knowing the year's rates. This favours the rates: if they do not
+help even then, they will not help in a real forecast.
+
+\textbf{Benchmark.} The last-value forecast predicts that every cell keeps its value from the last
+training year.
+
+\subsection{Models}
+Four models from the course are compared. A neural network is left out: with 42 to 98 training
+rows and seven years it would have far more parameters than the data can pin down.
+
+\textbf{Ridge regression} \cite{hoerl1970,hastie2009} on the scaled numeric inputs and the one-hot
+cells. It extrapolates any slope it has learned in a straight line, which is what lets it
+forecast a trend, and what makes it dangerous when an input leaves its training range.
+
+\textbf{Random forest and gradient boosting} \cite{hastie2009} on the same inputs. Both are
+ensembles of regression trees, and a tree's forecast is an average of training targets. They
+can find non-linear effects and interactions, but they \emph{cannot extrapolate}: for a year, a
+rate or a vacancy rate beyond anything seen in training, they predict what they predicted at the
+edge of the training range. In this data set that is a strong restriction, because the test
+years lie beyond the training range in the year and, for 2023, in the mortgage rate and the
+vacancy rate.
+
+\label{sec:gp-method}
+\textbf{Gaussian process} \cite{rasmussen2006}, the model of the proposal. A GP on its own reverts
+to its mean when asked about a year it has not seen, so it is put on top of a ridge base with the
+cell levels and the linear trend. The GP models what the base leaves over, with an anisotropic
+RBF kernel on the one-hot cells and, in the trend-only version, the year; in the other versions
+the year is replaced by the rates or the vacancy rate. (With the year and the rates both in the
+kernel, the product form of the RBF makes the correlation with every training year fade in an
+unseen year, so the rates could never move a test forecast.) The noise variance of each
+observation is its per-cell sampling noise plus a common nugget; the kernel parameters are
+estimated by maximum marginal likelihood. Besides a forecast, the GP gives a predictive
+standard deviation, which should grow when it is asked about rates or vacancy it has not seen.
+
+\subsection{Tuning without looking ahead}
+The training years are 2016--2022 and the test years 2023--2024, as in the proposal. The
+hyperparameters (the ridge penalty, on 11 values; tree depth, leaf size and the share of inputs
+per split for the forest, 18 combinations; learning rate, depth, number of trees and leaf size
+for boosting, 16 combinations) are chosen separately for every model, target and input set by
+expanding-window cross-validation: each of the validation years 2019--2022 is predicted by a
+model fitted only on the years before it. The grids are small on purpose: with seven training
+years there is much room to overfit the validation years. The test years are used once, at the
+end.
+
+\subsection{Evaluation and inference}
+Accuracy is measured by the root mean squared error (RMSE) and the mean absolute error, in log
+points $\times 100$ (roughly \%) for rents and prices and in percentage points for the yield, and
+by the skill, the reduction in mean squared error relative to the last-value forecast.
+
+\textbf{The year is the unit of evidence.} The rates and the vacancy rate are the same for every
+cell in a year. The 28 test rows for rents are therefore not 28 independent tests of whether
+rates help: they are two years, each seen through 14 cells, and the training data contain seven
+years of rate information. No p-value is computed from two years. Instead, every comparison is
+shown year by year, over the four validation years and the two test years (six one-year-ahead
+comparisons), and checked for robustness.
+
+
+\section{The data set: its source, and how it was cleaned}
+\label{sec:data}
+
+\subsection{Sources}
+All data are public, were downloaded on 21 October 2026 by a script in the repository, and are
+included unchanged. From the City of Winterthur (its housing monitor, published in the open-data
+catalogue of the Canton of Zurich): \textbf{asking and
+sitting-tenant rents} \cite{statzh_rents}, the mean net monthly rent by district, rooms (1 to
+6+) and window (2017--19, 2019--21, 2021--23), asking rents from listings (ImmoCompass AG) and
+sitting-tenant rents from the federal structural survey, a sample, for all, cooperative and other
+tenants (555 rows); \textbf{listings} \cite{statzh_listings}, the 10th to 90th percentiles of the
+asking rent (CHF per m$^2$ per year) and asking price (CHF per m$^2$) by district and flat age
+(older, new, all), 2016--2024, with the number of listings (431 rows; about 20,000 rent and 2,700
+sale listings); and the \textbf{vacancy} rate of Winterthur on 1 June, 1984--2026
+\cite{statzh_vacancy}. From the Swiss National Bank \cite{snb_data}: the monthly 5-year fixed
+mortgage rate for new loans and the 10-year Confederation bond yield.
+The listings come from portals such as Homegate and ImmoScout24, with Newhome added from 2024. On 3 November 2026,
+after the download, the city revised its sitting-tenant rents; with the revised file the city-wide
+gap is 0.4 to 0.6 points larger in each window, and the cooperative gap 2.5 to 3.5 points larger.
+
+\subsection{Cleaning and checks}
+Each file was checked before use. In the listings data, the 33 groups with too few listings
+for publication have blank percentiles and are dropped. Older plus new flats add up exactly to
+all flats; the percentiles are in order; and the district counts add up to the city count to
+within three listings a year. The vacancy rate recomputed from the two counts matches the
+published one in all 43 years.
+
+\textbf{Gross yield.} The gross yield of a district and flat age is the median asking rent per m$^2$
+per year divided by the median asking price per m$^2$. The flats offered for rent are not the
+flats offered for sale, so this is a market-level indicator, not the yield of any particular
+flat.
+
+\textbf{Noise of a median.} A median from $n$ listings is itself uncertain. With
+$\sigma \approx \log(p_{75}/p_{25})/1.349$, its standard error on the log scale is about
+$1.2533\,\sigma/\sqrt{n}$; rents are also published in steps of CHF~5, and the variance of that
+rounding is added. For the yield, the variances of the log rent and the log price are added
+(delta method). This per-cell noise is used by the Gaussian process (section~3.2).
+
+\textbf{Rates.} Both rate series are averaged over each calendar year, matching the annual listings
+data. The previous year's averages are kept for a robustness check.
+
+\textbf{A break in the listings.} The number of rent listings falls from about 2,500 a year in
+2016--2022 to 936 in 2023 and 1,193 in 2024, while sale listings do not fall. This matches the
+fall in vacancy (fewer empty flats to advertise), but a change in how the listings were
+collected cannot be ruled out from the data. The per-cell noise accounts for the smaller
+samples; the break is a caveat for the test years.
+
+\subsection{The panel}
+The models use one row per district (7), flat age (older, new) and year (2016--2024): 126 rows.
+``All flats'' is the mix of the two and would count the same listings twice; it is used only in
+a robustness check. Rents are complete; prices, and therefore yields, are missing in 30 cells,
+mostly new flats in the smaller districts, leaving 96 rows. A cell has on average 183 rent
+listings a year in the training years and 76 in the test years, and 23 and 36 sale listings
+(descriptive statistics in \texttt{results/tables/tab1\_descriptive.tex}).
+
+
+
+\section{The implementation}
+\label{sec:implementation}
+
+The analysis is in Python 3.12 with pandas, NumPy, SciPy, scikit-learn \cite{pedregosa2011} and
+matplotlib: a download script and six notebooks, run in order by \texttt{run\_all.py}, for
+cleaning (\texttt{02\_clean}), description and the rent gap (\texttt{03\_explore}), the three
+forecasting models (\texttt{04\_models}), evaluation (\texttt{05\_evaluate}), robustness
+(\texttt{06\_robustness}) and the Gaussian process (\texttt{07\_gp}), with shared code in
+\texttt{helpers.py}. Every table, figure and quoted number is produced by the notebooks
+(numbers in \texttt{results/numbers.json}); random elements use a fixed seed, and the whole
+analysis runs in about four minutes on a laptop. The cross-validation errors of every model and the
+chosen hyperparameters are written to the repository, in the files
+\texttt{tab3\_cv.tex} (folder \texttt{results/tables}) and \texttt{chosen\_settings.json} (folder
+\texttt{results}).
+
+The cross-validation errors already point to the main result. Adding the rates raises the
+validation error of every model for every target: for ridge it roughly doubles it for rents and
+raises it by half for prices and yields. Adding the vacancy rate changes it little.
+
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Asking rents are about a sixth above sitting-tenant rents}
+\Cref{fig:gap} shows the gap (the numbers are in \texttt{results/tables/tab2\_rent\_gap.tex}). In the whole city and averaged over flat
+sizes, advertised flats cost 17\% more than sitting tenants paid in 2017--2019, 15\% in
+2019--2021 and 16\% in 2021--2023. The gap grows with flat size: 11--14\% for three rooms,
+about 30\% for six rooms or more. It is largest for cooperative tenants, whose rents are set at
+cost: an advertised flat costs about 40\% more than a cooperative tenant pays, against 13--14\%
+for other tenants. Across districts, the gap in 2021--2023 ranges from 12.5\% (Veltheim) to
+19.5\% (Seen).
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig2_rent_gap.pdf}
+  \caption{Asking rent over sitting-tenant rent, minus one (\%), for flats of the same size in
+    the same window. (a) Whole city, all owners. (b) Whole city, 2021--2023, by owner type of
+    the sitting tenants (one-room cooperative flats: too few to publish). (c) Each district,
+    averaged over flat sizes with the survey sample as weights; colours as in (a).}
+  \label{fig:gap}
+\end{figure}
+
+
+The city-wide gap hardly moved, although the mortgage rate rose and vacancy fell in the last
+window. With three overlapping windows, this says little about cause, and the last window ends
+in 2023, when the reference rate that governs sitting-tenant rents had only just started to rise
+(from 1.25\% to 1.50\% in June 2023 and 1.75\% in December 2023 \cite{bwo_reference_rate}). The
+annual listings data are better suited to the second part of the question.
+
+
+\subsection{The models against the benchmark: extrapolation decides}
+\Cref{tab:accuracy} compares the forecasts on the test years. Which model wins depends on one
+thing: whether extrapolating the 2016--2022 trend was right.
+
+\input{\tabledir tab4_accuracy.tex}
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig4_forecasts.pdf}
+  \caption{Actual values (average over the cells observed in every year) and the test forecasts,
+    all models fitted on 2016--2022. Dashed: ridge with the trend only; solid: each model with
+    the trend and the rates.}
+  \label{fig:forecasts}
+\end{figure}
+
+\textbf{Prices kept rising}, so ridge, which extends the trend, is best (RMSE 8.24 against 15.27
+for the last value). The trees cannot extend it: their price forecasts for 2024 are only 1--2
+log points above 2022, against an actual rise of 7.7 (\cref{fig:forecasts}b).
+
+\textbf{The yield stopped falling} in 2022, so ridge, which continues the fall, overshoots (0.38),
+while the trees, which stay near the 2022 level, are much better (0.27--0.31): here the trees'
+inability to extrapolate is an advantage.
+
+\textbf{Asking rents broke their trend}: almost flat until 2022, then up 2\% in 2023 and another
+7\% in 2024. No model sees it coming. Ridge does a little better than the last value (7.79
+against 8.50), boosting about as well (8.08), and the random forest with the trend only is worse
+than the last value (8.59): it places 2023 and 2024 with the training years nearest to them and
+forecasts a slight fall.
+
+\subsection{Rates do not help in a way that survives the checks}
+On the test years alone, adding the rates helps in some places: ridge for rents (RMSE 7.55
+against 7.79), boosting for prices (10.00 against 11.12), the forest for the yield (0.27 against
+0.28). \Cref{tab:gain} shows why these gains are not evidence. Over the six
+one-year-ahead forecast years (four validation years, each forecast from earlier years only, and
+the two test years), the rates lower the error in only 13 of 54 model--target--years. Every gain
+in the test years comes with losses in the validation years: ridge with rates is worse for rents
+in all four validation years (by 551\% in 2022), and boosting with rates, which helps prices in
+the test years, is worse for prices in all four validation years.
+
+\input{\tabledir tab5_gain_by_year.tex}
+
+
+
+\subsection{Why: everything the models know about rates comes from 2022}
+From 2016 to 2021 the mortgage rate barely moved (1.09\% to 1.24\%) and the bond yield stayed
+near zero; then both jumped in 2022: the training range of the mortgage rate is 1.09--2.20\%, and its 2023
+value, 2.79\%, lies above it. A model fitted on 2016--2021 has never
+seen a rate change, so when it meets the 2022 rates it extrapolates a slope estimated from noise:
+that is the 551\% error of ridge for rents in 2022. A model fitted on 2016--2022 has seen one
+jump, and learns that whatever was special about 2022 goes with high rates.
+
+
+
+\Cref{fig:scenarios} shows what each model believes. The test rows of 2024 are held fixed and the
+two rates are set to the values of each year in turn. Ridge believes higher rates raise asking
+rents \emph{and} asking prices: under the 2023 rates, prices would be 1.6 log points higher than
+under the 2022 rates, and under the 2016 rates 3.6 points lower. Higher financing costs pushing
+prices up is the opposite of what the user-cost and capitalisation arguments of
+section~2 predict. The random forest learns the same step, but as a step: every rate
+above the 2021 level gives the 2022 forecast, and the 2023 rates, beyond the training range,
+change nothing. For the trees, a high rate is simply a label for ``2022'', the last and highest
+training year, which is also why rates can help boosting in the test years: they let it give
+2023 and 2024 the 2022 level. None of these responses is a usable rate effect.
+
+\begin{figure}[!htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig6_rate_scenarios.pdf}
+  \caption{What each model with rates believes. The 2024 test rows are held fixed and the two
+    rates are set to the values of each year 2016--2024; the average forecast is shown relative to
+    the one under the 2022 rates, against the scenario's mortgage rate. Red band: the 2023 rate,
+    beyond the training range.}
+  \label{fig:scenarios}
+\end{figure}
+
+\subsection{Vacancy is the more promising input, for rents}
+The vacancy rate does better than the rates: it lowers the error in 32 of the 54
+model--target--years, and in 10 of the 18 test-year cases. For asking rents with ridge it lowers
+the test error by 12\% in 2023 and 19\% in 2024 (\cref{tab:gain}). This fits the stock-flow
+argument: asking rents rose as vacancy fell to 0.14\%, among the lowest values since the series
+began in 1984. But the test vacancy rates, 0.19\% and 0.14\%, are below anything seen in training
+(0.37\%): ridge is again extrapolating a straight line, and the trees treat them as 2022.
+
+\subsection{Robustness}
+\Cref{tab:robustness} changes one thing at a time, for every model: re-fitting every year, using
+last year's rates and vacancy, one rate at a time, all flats per district instead of older and
+new, and default instead of tuned settings. Across all checks, the rates lower the test error in
+27 of 63 cases: 5 of 21 for rents, 6 of 21 for prices and 16 of 21 for the yield. The yield is the
+most favourable case for the rates, but the gains are small (mostly below 10\%) and come from the
+two test years only; in the validation years the rates raised the yield error of ridge and the
+forest in every year (\cref{tab:gain}). Last year's rates are disastrous for ridge: the lagged mortgage
+rate barely changed in the training years (1.09\% to 1.31\%), so its 2023 value (2.20\%) is an
+extreme extrapolation. The vacancy rate lowers the error in 26 of 45 cases, and in 11 of 15 for
+rents.
+
+\input{\tabledir tab6_robustness_summary.tex}
+
+\subsection{The Gaussian process}
+\Cref{tab:gp} shows the GP. For rents, the GP with the trend only is the most accurate GP
+(RMSE 7.20), and better than any other model except ridge with vacancy (7.11); adding the rates
+(7.50) or vacancy (7.75) makes it worse. For prices and yields the GP adds nothing to its ridge
+base: the kernel's residual part fades in the test years and all three versions give the same
+forecast.
+
+\input{\tabledir tab7_gp.tex}
+
+The length scales show how the GP uses each input. For rents, it ignores the bond yield
+(length scale 223 standard deviations) and uses the mortgage rate. For prices, the bond yield
+and the vacancy rate get length scales of 0.01 and 0.04: the GP uses them as a label for the
+year, since every year has a different value, which is exactly the problem of the ridge model.
+
+The GP is at least honest about what it does not know. For rents, its predictive standard
+deviation in 2023 is 1.7 times its level under the training years' rates in the version with
+rates, and 2.5 times in the version with vacancy (the scenario figure is in the repository,
+\texttt{figures/fig7\_gp\_scenarios.pdf}). It is not honest enough: only
+54--61\% of the test rents fall inside its 90\% intervals, because no version expected the rise
+of 2023--2024.
+
+
+
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Advertised flats in Winterthur cost about a sixth more than sitting tenants pay for the same
+size, and about 40\% more than cooperative tenants pay; the gap is largest for large flats and
+did not change much between 2017--2019 and 2021--2023.
+
+Mortgage rates and the bond yield do not improve the forecasts of asking rents, asking prices or
+gross yields, with ridge regression, a random forest, gradient boosting or a Gaussian process, in a
+way that survives the validation years and the robustness checks. The reason is not that rates do
+not matter, but that the data cannot tell: from 2016 to 2021 rates did not move, so all the models
+can learn about them comes from the jump of 2022. Ridge learns that high rates go with high
+prices and extends that line; the trees, which cannot extrapolate, learn that a high rate means
+``2022''. Either way, the rate is a label for the year. Which model forecasts best depends mostly
+on whether the 2016--2022 trend continued: ridge wins for prices, which kept rising, and the
+trees for the yield, which stopped falling. The vacancy rate is the more
+promising input for asking rents, consistent with a market that tightened sharply, but with two
+test years outside the training range this is a hypothesis, not a result.
+
+The limitations are clear. The listings data cover nine years and one rate cycle; the number of
+rent listings fell by more than half in 2023, for reasons the data cannot show; the gross yield
+is a ratio of medians of different flats; and the rent-gap data end in 2023, before the rises
+in the reference rate reached sitting tenants. Natural next steps are a longer history (the
+vacancy series goes back to 1984 and rate series further), the rent-gap windows after 2023, the
+reference rate itself as an input for sitting-tenant rents, and other Swiss cities, whose rates
+are the same but whose vacancy rates differ, which would separate the two channels.
+
+\appendix
+\section{Declaration of tools used}
+\label{sec:tools}
+
+\textbf{Generative AI.}
+\begin{itemize}
+  \item \emph{Claude Code} (Anthropic; model Claude Opus 5.5), a coding agent that writes and runs
+    code, did most of the implementation and writing. It wrote the six notebooks
+    (\texttt{02\_clean} to \texttt{07\_gp}), \texttt{helpers.py}, \texttt{run\_all.py}, the
+    present version of \texttt{01\_get\_data.py} and the README; it ran the
+    notebooks and inspected the raw data; it proposed design decisions described in
+    sections~3 and~4 (the per-cell noise of a median, the panel of older and new flats,
+    the year-level evaluation, the ridge base under the Gaussian process); and it drafted the
+    text of this paper and the slides and speaker notes for the recorded presentation. Each code
+    file names it in its header.
+  \item The project proposal was written by the author, without AI tools.
+\end{itemize}
+
+\textbf{The author's own contribution.} I wrote the project proposal and chose the research
+question. I chose Winterthur because it is close to Zurich, and I wanted to understand why its
+rents are high when one might expect them to be lower. I selected the data sources, decided to
+add the random forest and gradient boosting models to the comparison, and directed the AI tool
+that wrote most of the code and drafted the text. I re-ran the notebooks on my own computer and
+confirmed that the results match those reported here. I have read the paper and the code, and I
+take responsibility for them.
+
+\textbf{Code not written by the author or the tools above.} Apart from published libraries used
+as intended (pandas, NumPy, SciPy, scikit-learn, matplotlib, Jupyter's nbclient, requests), no
+code was taken from other sources or from course materials.
+
+\textbf{Other material.} The paper uses SIAM's \LaTeX\ article class, as SIAM provides it
+(file \texttt{siamart171218.cls}). The data are public; the raw files are
+included unchanged, and both sources are cited. The three Winterthur datasets are published on
+opendata.swiss under its terms of use: ``open use'' for the vacancy data, and ``open use, must
+provide the source'' (author, title and link) for the two rent datasets, which the references
+give. The Swiss National Bank allows its data to be used for non-commercial purposes; this
+project is non-commercial.
+
+\bibliographystyle{siamplain}
+\bibliography{references}
+
+\end{document}
